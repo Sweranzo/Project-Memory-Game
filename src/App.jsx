@@ -69,13 +69,13 @@ function App() {
       setBestScore((previousValue) => Math.max(nextScore, previousValue));
       setThumbsUp(true);
       setCrying(false);
+      setCardTracker((previousValue) => [...previousValue, objId]);
     } else {
       setThumbsUp(false);
       setCrying(true);
       setScore(0);
       setCardTracker([]);
     }
-    setCardTracker((previousValue) => [...previousValue, objId]);
   }
   return (
     <>
